@@ -14,6 +14,7 @@ $ tree -L 2 -d --noreport .
 │   ├── tiff
 │   └── webp
 ├── fuzzers		# Fuzzer-specific seed inputs
+│   ├── analyzeload_fuzzer
 │   ├── generic_buffer_with_args_fuzzer
 │   └── vips_fuzzer
 ├── regressions		# Shared regression test cases
