@@ -2,6 +2,12 @@
 
 ## SPDX-License-Identifier: MIT
 
+mkdir -p fuzzers/analyzeload_fuzzer
+
+gcc generate_analyze_seeds.c `pkg-config vips --cflags --libs`
+./a.out fuzzers/analyzeload_fuzzer
+rm -f a.out
+
 cd seeds/
 mkdir -p {ppm,vips}
 
